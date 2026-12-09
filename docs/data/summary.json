@@ -1,5 +1,5 @@
 {
- "run_utc": "2026-12-08T22:39Z",
+ "run_utc": "2026-12-09T08:01Z",
  "model": "v0 expert-prior logistic (not yet calibrated)",
  "forecast_source": "open-meteo",
  "n_wards": 203,
